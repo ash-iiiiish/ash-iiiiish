@@ -29,7 +29,7 @@
 
 ## `$ whoami`
 
-I'm a Computer Science undergraduate focused on **Generative AI, agentic workflows, backend engineering, and applied machine learning.**
+I'm a Computer Science undergraduate focused on **Generative AI, agentic workflows, backend engineering, and applied machine learning..**
 
 I enjoy building beyond the chatbot layer: systems that retrieve knowledge, call tools, coordinate workflows, process visual information, and integrate AI into usable applications.
 
