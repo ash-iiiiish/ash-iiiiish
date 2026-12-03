@@ -108,6 +108,6 @@ I enjoy building beyond the chatbot layer: systems that retrieve knowledge, call
 
 <br><br>
 
-<sub>Designed around building, evaluating, and improving real-world AI systems.</sub>
+<sub>Designed around building,evaluating, and improving real-world AI systems.</sub>
 
 </div>
