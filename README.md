@@ -4,7 +4,7 @@
 
 ### AI/ML Engineer · Generative AI · Agentic Systems
 
-**Building AI systems that can reason, retrieve, use tools,  and solve real-world problems.**
+**Building AI systems that can reason, retrieve, use tools, and solve real-world problems.**
 
 <p>
   <a href="https://github.com/ash-iiiiish">
