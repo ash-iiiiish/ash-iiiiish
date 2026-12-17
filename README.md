@@ -1,11 +1,5 @@
 <img src="assets/header.svg" width="100%" alt="Ashish Kumar, AI &amp; Backend Engineer" />
 
-<table align="right">
- <tr><td><a href="https://github.com/ash-iiiiish?tab=repositories">Repositories</a></td></tr>
- <tr><td><a href="https://www.linkedin.com/in/ash-iiiiish/">LinkedIn</a></td></tr>
- <tr><td><a href="mailto:kumarashisha54@gmail.com">Email</a></td></tr>
-</table>
-
 ### About Me
 
 **Building AI systems that can reason, retrieve, use tools, and solve real-world problems.**
